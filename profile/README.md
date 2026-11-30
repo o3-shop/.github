@@ -1,6 +1,6 @@
 # O3-Shop
 
-**O3-Shop is an open-source e-commerce platform for PHP**, no vendor lock-in, and an existing OXID eShop 6.x shop can [migrate to it](https://docs.o3-shop.com/en/latest/User/Installation/Migration.html).
+**O3-Shop is an open-source e-commerce platform for PHP**, no vendor lock-in. Running an existing shop on the upstream project? You can [migrate it to O3-Shop](https://docs.o3-shop.com/en/latest/User/Installation/Migration.html).
 
 [Website](https://www.o3-shop.com) · [Documentation](https://docs.o3-shop.com) · [Community](https://community.o3-shop.com) · [Issues](https://github.com/o3-shop/o3-shop/issues)
 
@@ -20,7 +20,7 @@ Shop on http://localhost:8080, admin on http://localhost:8080/admin/. Details: [
 | Work on the core | [shop-ce](https://github.com/o3-shop/shop-ce): `./docker.sh start` gives you a full dev stack |
 | Report a bug or request a feature | [o3-shop/o3-shop issues](https://github.com/o3-shop/o3-shop/issues): **all** issues live there, for every repository |
 | Contribute | [How to contribute](https://docs.o3-shop.com/en/latest/Developer/HowToContribute.html) and the [`good first issue`](https://github.com/o3-shop/o3-shop/issues?q=is%3Aopen+label%3A%22good+first+issue%22) label |
-| Migrate from OXID eShop 6.x | [Migration guide](https://docs.o3-shop.com/en/latest/User/Installation/Migration.html) |
+| Migrate a shop from the upstream project | [Migration guide](https://docs.o3-shop.com/en/latest/User/Installation/Migration.html) |
 
 ## Repository map
 
