@@ -1,6 +1,6 @@
 # O3-Shop
 
-**O3-Shop is an open-source e-commerce platform for PHP**, the community continuation of OXID eShop Community Edition 6.4. GPL-3.0, no vendor lock-in, and an existing OXID eShop 6.x shop can [migrate to it](https://docs.o3-shop.com/en/latest/User/Installation/Migration.html).
+**O3-Shop is an open-source e-commerce platform for PHP**, no vendor lock-in, and an existing OXID eShop 6.x shop can [migrate to it](https://docs.o3-shop.com/en/latest/User/Installation/Migration.html).
 
 [Website](https://www.o3-shop.com) · [Documentation](https://docs.o3-shop.com) · [Community](https://community.o3-shop.com) · [Issues](https://github.com/o3-shop/o3-shop/issues)
 
